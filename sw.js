@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bmp-attendance-v104-pwa';
+const CACHE_NAME = 'bmp-attendance-v105-pwa';
 const APP_SHELL = [
   './',
   './index.html',
